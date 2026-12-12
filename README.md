@@ -73,7 +73,7 @@ The vision, name, emblem, and initial architectural direction are established. I
 
 <div align="center">
 
-Created by **[Stozeks](https://github.com/Stozeks)**
+Created by **[Stozeks](https://github.com/Stozeks)** and Stephenson 
 
 *Rigel Space — Built to evolve with you.*
 
