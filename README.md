@@ -1,82 +1,82 @@
+<div align="center">
+
+<img src="assets/brand/rigel-emblem.png" alt="Rigel Space emblem — silver compass, serif R and four-point star" width="260" />
+
 # RIGEL SPACE
 
 **Your Space. Your Possibilities.**
 
 *A modular desktop workspace designed around the way you work.*
 
+**Status: Early development · Windows-first · Local-first**
+
+</div>
+
 ---
 
 ## Introducing Rigel Space
 
-**Rigel Space** is an upcoming desktop platform built to bring projects, files, tools, and workflows together in one thoughtfully designed environment.
+**Rigel Space** is an upcoming desktop platform designed to bring projects, files, tools, and workflows together in one thoughtfully crafted environment.
 
-Instead of forcing everyone into the same interface, Rigel Space is designed to adapt to different people, professions, and ways of working.
+Rather than forcing everyone into the same interface, Rigel Space aims to adapt to different people, professions, and ways of working.
 
-One application. Different workspaces. Your own experience.
+**One application. Different workspaces. Your own experience.**
 
-## Explore the Vision
+## Explore the vision
 
-| Workspace | Purpose |
-|---|---|
-| **Developer** | Projects, Git repositories, code, logs, APIs, and development tools. |
+| Workspace | Planned focus |
+| --- | --- |
+| **Developer** | Local projects, Git repositories, code, logs, APIs, JSON, and development tools. |
 | **Creative** | Design assets, references, images, palettes, and creative workflows. |
 | **Productivity** | Tasks, notes, documents, planning, and project organization. |
 | **Personal** | Files, collections, personal storage, archives, and backups. |
 
-Each workspace is planned as part of a shared modular platform, allowing users to focus on the tools that matter to them.
+Workspaces will share a common platform while letting users focus on the tools that matter to them. These are **planned capabilities**, not features already available for download.
 
-## The Rigel Ecosystem
+## The Rigel ecosystem
 
-Our long-term vision includes four interconnected components:
-
-- **Rigel Core** — The foundation of the platform.
+- **Rigel Core** — Platform foundation and shared services.
 - **Rigel Studio** — Tools, editors, and creative capabilities.
 - **Rigel Vault** — Files, collections, and data management.
-- **Rigel Flow** — Workflows and automation.
+- **Rigel Flow** — Workflows and local automation.
 
-These components are part of the planned product vision and will be developed progressively.
+The ecosystem will be developed progressively, with reliability and usability taking priority over feature count.
 
-## Our Principles
+## Design and engineering principles
 
-**Modularity** — Use the features you need without unnecessary complexity.
+- **Modularity** — Use what you need without unnecessary complexity.
+- **Local-first** — Put data ownership and privacy first.
+- **Craftsmanship** — Build a refined, consistent, accessible experience.
+- **Reliability** — Treat security, stability, and data integrity as essentials.
+- **Thoughtful evolution** — Improve through real-world feedback and measured iteration.
 
-**Privacy by Design** — Prioritize local data ownership and responsible permissions.
+## Development journey
 
-**Craftsmanship** — Build a refined, consistent, and accessible user experience.
+**Founded in December 2026.** Rigel Space is currently in its product foundation stage. This public repository documents its path from concept to working desktop software.
 
-**Reliability** — Treat stability, security, and data integrity as essential.
+Follow the progress:
 
-**Continuous Evolution** — Improve through real-world feedback, testing, and thoughtful iteration.
+- [Development journey](docs/JOURNEY.md)
+- [Public roadmap](docs/ROADMAP.md)
 
-## Development Journey
+We plan to publish selected design previews, milestones, public documentation, and product announcements here. The main application source code is maintained in a **separate private development repository**.
 
-**Project initiated: December 2026**
-
-Rigel Space is currently in its early planning and foundation stage.
-
-This public repository is dedicated to documenting the journey from the first concept to a functioning desktop product.
-
-Here we plan to share:
-
-- Development milestones and progress updates.
-- Interface previews and design explorations.
-- Product announcements and roadmap updates.
-- Selected technical insights and public documentation.
-
-The main application source code is maintained in a separate private development repository.
-
-## Current Status
+## Current status
 
 **Early Development — Foundation**
 
-The product vision, initial branding, and architectural direction have been established. Implementation and public releases are upcoming.
+The vision, name, emblem, and initial architectural direction are established. Implementation and public releases are upcoming.
 
-No public application download is available yet.
+**No public application download is available yet.**
 
 ---
 
-**Created by [Stozeks](https://github.com/Stozeks)**
+<div align="center">
+
+Created by **[Stozeks](https://github.com/Stozeks)**
 
 *Rigel Space — Built to evolve with you.*
 
 © 2026 Rigel Space. All rights reserved.
+
+</div>
