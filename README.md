@@ -52,7 +52,7 @@ The ecosystem will be developed progressively, with reliability and usability ta
 
 ## Development journey
 
-**Founded in December 2026.** Rigel Space is currently in its product foundation stage. This public repository documents its path from concept to working desktop software.
+**Rigel Space, founded in October 2026, is currently laying the groundwork for its product. This open repository documents the company’s journey—from the initial concept to a full-fledged desktop software application.
 
 Follow the progress:
 
