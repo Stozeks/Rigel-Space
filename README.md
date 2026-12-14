@@ -75,8 +75,6 @@ The vision, name, emblem, and initial architectural direction are established. I
 
 Created by **[Stozeks](https://github.com/Stozeks)** 
 
-*Rigel Space — Built to evolve with you.*
-
 © 2026 Rigel Space. All rights reserved.
 
 </div>
