@@ -11,7 +11,7 @@
 
 `Active Development` · `Windows-first` · `Local-first`
 
-[About](#about-rigel-space) · [Workspaces](#workspaces) · [Development](#current-progress) · [Roadmap](docs/ROADMAP.md)
+[About](#about-rigel-space) · [Previews](#a-first-look-at-rigel-space) · [Workspaces](#workspaces) · [Development](#current-progress) · [Roadmap](docs/ROADMAP.md)
 
 </div>
 
@@ -31,6 +31,77 @@ Rigel Space is also a long-term project through which I want to explore software
 
 ---
 
+## A First Look at Rigel Space
+
+Here's a first look at what I've been working on.
+
+These screenshots are taken from the current internal development build. Both the interface and functionality will continue to evolve as I introduce new tools and refine the experience.
+
+### Rigel Home
+
+<div align="center">
+
+<img src="assets/previews/rigel-home.png" alt="Rigel Space — Home and Workspace Launcher" width="100%" />
+
+*One platform. Different worlds.*
+
+</div>
+
+The starting point of Rigel Space. A dedicated launcher that brings together different working environments, each with its own purpose and visual identity.
+
+### Inside Developer Studio
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/previews/welcome-canvas.png" alt="Developer Studio Welcome Canvas" width="100%" />
+      <br />
+      <b>Welcome Canvas</b>
+      <br />
+      <sub>A quiet starting point for your work.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/previews/workspace-preview.png" alt="Dedicated Workspace" width="100%" />
+      <br />
+      <b>Dedicated Workspace</b>
+      <br />
+      <sub>Built around focus and simplicity.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/previews/project-explorer.png" alt="Rigel Project Explorer" width="100%" />
+      <br />
+      <b>Project Explorer</b>
+      <br />
+      <sub>Clear structure and distinct file identities.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/previews/developer-studio.png" alt="Developer Studio Code Editor" width="100%" />
+      <br />
+      <b>Editor Experience</b>
+      <br />
+      <sub>A dedicated environment for working with code.</sub>
+    </td>
+  </tr>
+</table>
+
+### Focus Mode
+
+<div align="center">
+
+<img src="assets/previews/focus-mode.png" alt="Developer Studio — Focus Mode" width="100%" />
+
+*Less interface. More room to think.*
+
+</div>
+
+Focus Mode removes unnecessary interface elements and gives more space to the editor without losing the current working state.
+
+Some internal project details have been obscured in these previews.
+
+---
+
 ## Workspaces
 
 | Workspace | Focus | Status |
@@ -42,6 +113,8 @@ Rigel Space is also a long-term project through which I want to explore software
 
 I'm currently focusing on Developer Studio before moving on to the other workspaces.
 
+Each environment will have its own tools, interface, and workflow while sharing the same platform foundation.
+
 ---
 
 ## Developer Studio
@@ -52,7 +125,7 @@ Developer Studio is the first workspace I'm building for Rigel Space.
 
 The goal is to create a comfortable development environment with useful project tools, a clean interface, and as much space for actual work as possible.
 
-### What's already implemented
+### What's Already Implemented
 
 - Local Project Explorer
 - Workspace-scoped file access
@@ -63,22 +136,28 @@ The goal is to create a comfortable development environment with useful project 
 - Independent editor states
 - Undo and redo
 - Unsaved changes protection
-- Breadcrumbs
-- Contextual status bar
+- Breadcrumb navigation
+- Contextual editor status bar
 - Resizable and collapsible Explorer
 - Modular Activity Bar
 - Focus Mode
 - Custom application title bar
+- Custom interface tooltips
+- Welcome Canvas
 - Dedicated workspace architecture
 - Rigel Design System
+- Animated workspace launcher
+- Smooth workspace transitions
 
 The application is already running as an internal desktop prototype.
 
 For now, files can be opened and edited in memory. Saving changes to disk is not yet available.
 
-### What I want to build next
+### What I Want to Build Next
 
 - Project Intelligence
+- Project indexing
+- Technology and framework detection
 - File and content search
 - Command Palette
 - Git integration
@@ -93,13 +172,24 @@ The order may change as development progresses.
 
 ## Astral Minimalism
 
+**A visual identity built around precision, restraint, and purpose.**
+
 Astral Minimalism is the visual direction I'm developing for Rigel Space.
 
 I wanted the application to have its own identity rather than look like another generic desktop tool.
 
-Dark graphite surfaces, silver accents, subtle geometry, soft lighting, and carefully designed animations form the basis of its visual style.
+Dark graphite surfaces, metallic silver accents, subtle geometry, soft lighting, and carefully designed animations form the basis of its visual style.
 
-The Home experience is more atmospheric and expressive, while the actual workspaces are designed to remain practical, focused, and distraction-free.
+The design follows two complementary directions:
+
+| Experience | Direction |
+| :--- | :--- |
+| **Astral Experience** | Atmospheric, expressive, and identity-driven. |
+| **Professional Experience** | Functional, focused, compact, and distraction-free. |
+
+The Home experience is more atmospheric and expressive, while the actual workspaces are designed to remain practical and focused.
+
+I want Rigel Space to feel distinctive without making its interface unnecessarily complicated.
 
 I'm still refining this design language as the project grows.
 
@@ -109,12 +199,23 @@ I'm still refining this design language as the project grows.
 
 I'm gradually building Rigel Space around several related concepts:
 
-- **Rigel Core** — Shared architecture and platform services.
-- **Rigel Studio** — Editors, tools, and professional workspaces.
-- **Rigel Vault** — Files, collections, and personal data.
-- **Rigel Flow** — Future workflows and local automation.
+### Rigel Core
 
-These concepts are part of the long-term direction of the project.
+The shared architectural foundation and services behind the application.
+
+### Rigel Studio
+
+Editors, tools, and dedicated professional and creative workspaces.
+
+### Rigel Vault
+
+Personal files, collections, archives, and local data management.
+
+### Rigel Flow
+
+Future workflows, local automation, and productivity capabilities.
+
+These concepts are part of the long-term direction of the project. They will evolve progressively as the application grows.
 
 ---
 
@@ -127,6 +228,8 @@ There are a few things I want to keep at the heart of Rigel Space:
 - **Security** — Consider permissions and data integrity from the beginning.
 - **Modularity** — Build independent components that can evolve over time.
 - **Craftsmanship** — Pay attention to both engineering and design.
+- **Performance** — Keep the application responsive and avoid unnecessary complexity.
+- **Thoughtful Evolution** — Improve through testing, experience, and measured iteration.
 
 I'd rather take the time to build a solid foundation than rush into adding features that aren't ready.
 
@@ -137,11 +240,12 @@ I'd rather take the time to build a solid foundation than rush into adding featu
 | Technology | Purpose |
 | :--- | :--- |
 | **Tauri** | Desktop application framework |
-| **Rust** | Native backend |
-| **React** | User interface |
-| **TypeScript** | Application logic |
-| **Monaco Editor** | Code editing |
+| **Rust** | Native backend and system-level functionality |
+| **React** | Application interface |
+| **TypeScript** | Application logic and workspace architecture |
+| **Monaco Editor** | Code editing experience |
 | **CSS & SVG** | Custom interface and visual identity |
+| **Vite** | Frontend development and build tooling |
 
 Windows is currently my primary development platform.
 
@@ -161,15 +265,27 @@ I'm currently moving from building the visual foundation toward developing the a
 | :--- | :--- |
 | Product Concept & Branding | Completed |
 | Core Architecture | Implemented |
+| Security Foundation | Implemented |
 | Project Explorer | Implemented |
 | Editor Foundation | Implemented |
-| Dedicated Workspaces | Implemented |
+| Multi-file Editor Experience | Implemented |
+| Dedicated Workspace Architecture | Implemented |
 | Home & Workspace Launcher | Implemented |
-| Visual Foundation | Completed |
+| Astral Visual Identity | Implemented |
+| Rigel Design System | Implemented |
+| Professional Workspace Experience | Implemented |
 | Project Intelligence | Next |
-| Advanced Developer Tools | Planned |
+| Search & Navigation | Planned |
+| Command Palette | Planned |
+| Git Integration | Planned |
+| Terminal Engine | Planned |
 | Secure File Operations | Deferred |
-| Public Preview | Planned |
+| Settings & Personalization | Planned |
+| Performance & Stability | Planned |
+| Creative Studio | Planned |
+| Productivity | Planned |
+| Rigel Vault | Planned |
+| First Public Preview | Planned |
 
 There is still a lot of work ahead, but the project is beginning to take shape.
 
@@ -184,7 +300,23 @@ I'm using this repository to document the development of Rigel Space, share prog
 
 The application source code is currently maintained in a separate private development repository.
 
-There is no public application download yet.
+This repository contains public documentation, development updates, branding materials, and selected product previews.
+
+**There is no public application download yet.**
+
+---
+
+## A Personal Note
+
+Rigel Space is more than just another project for me.
+
+It's an opportunity to build something of my own, explore new technologies, improve as a developer, and turn a long-term idea into a real piece of software.
+
+I'm taking this project one step at a time, learning along the way and trying to make each part a little better than the last.
+
+Thanks for taking an interest in what I'm building.
+
+— Stozeks
 
 ---
 
@@ -193,6 +325,8 @@ There is no public application download yet.
 ### R I G E L
 
 *Your Space. Your Possibilities.*
+
+**Designed with purpose. Built with precision.**
 
 An independent project by **[Stozeks](https://github.com/Stozeks)**
 
