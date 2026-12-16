@@ -7,7 +7,7 @@
 
 *From an idea to a complete desktop experience.*
 
-`Active Development` · `December 2026`
+`Active Development` · `Last updated: December 2026`
 
 [Overview](../README.md) · [Development Journey](JOURNEY.md)
 
