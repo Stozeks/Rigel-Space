@@ -1,21 +1,369 @@
-# Rigel Space — Public Roadmap
 
-This roadmap presents product direction, **not a promise of availability or dates**. Priorities may change as we build and test.
+<div align="center">
 
-| Phase | Goal | Status |
-| --- | --- | --- |
-| 0. Product identity | Define vision, branding, and public development journal | In progress |
-| 1. Desktop foundation | Establish Tauri, React, TypeScript, Rust, local storage, and Windows build process | Planned |
-| 2. Astral UI | Design system, application shell, settings, and navigation | Planned |
-| 3. Workspaces | Create, configure, and organize modular workspaces | Planned |
-| 4. Rigel Vault | Link local folders, manage collections, metadata, and previews | Planned |
-| 5. Developer tools | Project catalog, source previews, Git overview, and log tools | Planned |
-| 6. Other workspaces | Initial creative, productivity, and personal workflows | Planned |
-| 7. Rigel Flow | Safe, permission-aware local automation | Planned |
-| 8. Public beta | Stability, security review, installer, documentation, and updates | Planned |
+<img src="../assets/brand/rigel-emblem.png" alt="Rigel Space emblem" width="160" />
 
-## Guiding principle
+# R I G E L &nbsp; R O A D M A P
 
-Build a small set of coherent, reliable workflows before expanding into a larger ecosystem. Protect user data and keep the interface simple even as capabilities grow.
+*From an idea to a complete desktop experience.*
 
-For confirmed milestones, see the [Development Journey](JOURNEY.md).
+`Active Development` · `December 2026`
+
+[Overview](../README.md) · [Development Journey](JOURNEY.md)
+
+</div>
+
+---
+
+## About This Roadmap
+
+I'm building Rigel Space as a long-term, independent software project.
+
+This roadmap reflects what I've already built, what I'm focusing on next, and where I eventually want to take the application.
+
+It's not a fixed release schedule. Priorities may change as I experiment, discover better solutions, and learn more during development.
+
+I'd rather build things properly than commit to artificial deadlines.
+
+---
+
+## Development Overview
+
+| Chapter | Direction | Status |
+| :--- | :--- | :--- |
+| I | Foundation & Identity | Completed |
+| II | Functional Expansion | Up Next |
+| III | Professional Tooling | Planned |
+| IV | Workspace Expansion | Planned |
+| V | Public Preview & Distribution | Planned |
+| VI | Long-term Evolution | Future |
+
+---
+
+## Chapter I — Foundation & Identity
+
+**Status: Completed**
+
+The first major chapter was focused on turning the original concept into a working desktop application with its own architecture, visual identity, and development environment.
+
+### Platform Foundation
+
+- [x] Product vision and naming
+- [x] Rigel brand identity
+- [x] Desktop application foundation
+- [x] Native Rust backend
+- [x] Initial security architecture
+- [x] Controlled workspace access
+- [x] Modular workspace architecture
+- [x] Workspace navigation and lifecycle
+
+### Developer Studio Foundation
+
+- [x] Local Project Explorer
+- [x] File and folder navigation
+- [x] Workspace-scoped file access
+- [x] Monaco Editor integration
+- [x] Multi-language syntax highlighting
+- [x] Multi-file editor tabs
+- [x] Independent editor states
+- [x] Undo and redo
+- [x] Unsaved changes protection
+- [x] Breadcrumb navigation
+- [x] Contextual status bar
+- [x] Activity Bar
+- [x] Focus Mode
+
+### Visual Foundation
+
+- [x] Astral Minimalism design direction
+- [x] Rigel Design System
+- [x] Dedicated workspace layouts
+- [x] Animated Rigel Signature
+- [x] Home and Workspace Launcher
+- [x] Individual workspace identities
+- [x] Animated workspace transitions
+- [x] Custom application title bar
+- [x] File identity system
+- [x] Custom tooltips
+- [x] Developer Studio Welcome Canvas
+- [x] Visual consistency improvements
+
+I'm happy with how the initial foundation has taken shape. Rigel Space is now a working internal desktop prototype rather than just a concept.
+
+There are still improvements to make, but I can now focus more on what the application actually does.
+
+<div align="center">
+
+<img src="../assets/previews/rigel-home.png" alt="Rigel Space visual foundation" width="100%" />
+
+*December 2026 — The first visual foundation.*
+
+</div>
+
+---
+
+## Chapter II — Functional Expansion
+
+**Status: Up Next**
+
+My next focus is making Developer Studio more useful by introducing tools that help users understand, navigate, and work with their projects.
+
+### Project Intelligence
+
+- [ ] Local project indexing
+- [ ] Programming language detection
+- [ ] Technology and framework detection
+- [ ] Project structure analysis
+- [ ] Project metadata
+- [ ] Dependency overview
+- [ ] Project insights
+- [ ] Project overview interface
+
+I want Rigel Space to understand more about an opened project instead of simply displaying its files.
+
+Project Intelligence is intended to become a foundation for other developer tools as the application grows.
+
+### Search & Navigation
+
+- [ ] Project-wide file search
+- [ ] Content search
+- [ ] Quick file navigation
+- [ ] Search filters
+- [ ] Search result previews
+
+### Command Palette
+
+- [ ] Central command interface
+- [ ] Quick access to workspace actions
+- [ ] Keyboard-driven navigation
+- [ ] Extensible command registry
+
+### Workspace Experience
+
+- [ ] Recent projects
+- [ ] Workspace preferences
+- [ ] Improved session management
+- [ ] Editor customization
+- [ ] Configurable keyboard shortcuts
+
+### Secure File Operations
+
+- [ ] Persistent file saving
+- [ ] External modification detection
+- [ ] File conflict handling
+- [ ] File and directory creation
+- [ ] Rename and move operations
+- [ ] Safe deletion workflows
+- [ ] Data integrity and recovery mechanisms
+
+Some internal groundwork for file writing already exists, but persistent saving remains disabled.
+
+I've deferred its integration until the remaining security and data integrity concerns are properly addressed.
+
+---
+
+## Chapter III — Professional Tooling
+
+**Status: Planned**
+
+Once the core project tools are established, I want to expand Developer Studio into a more capable development environment.
+
+### Git Integration
+
+- [ ] Repository detection
+- [ ] Branch overview
+- [ ] Working tree status
+- [ ] File change indicators
+- [ ] Diff viewer
+- [ ] Commit history
+- [ ] Controlled Git operations
+
+### Integrated Terminal
+
+- [ ] Native terminal foundation
+- [ ] Terminal sessions
+- [ ] Project-aware working directories
+- [ ] Terminal tabs
+- [ ] Session lifecycle management
+- [ ] Permission-aware execution
+
+### Developer Utilities
+
+- [ ] JSON viewer and formatter
+- [ ] Log viewer
+- [ ] API development tools
+- [ ] Markdown preview
+- [ ] Configuration file tools
+- [ ] Additional developer utilities
+
+### Editor Improvements
+
+- [ ] Expanded language support
+- [ ] Improved code navigation
+- [ ] Editor personalization
+- [ ] Additional language intelligence
+- [ ] More advanced editing capabilities
+
+### Performance & Reliability
+
+- [ ] Large project handling
+- [ ] Background processing
+- [ ] Resource management
+- [ ] Application startup optimization
+- [ ] Performance profiling
+- [ ] Stability improvements
+
+I want these tools to feel like natural parts of the workspace rather than disconnected utilities added for the sake of having more features.
+
+---
+
+## Chapter IV — Workspace Expansion
+
+**Status: Planned**
+
+Developer Studio is only the first part of Rigel Space.
+
+The long-term idea is to provide several independent environments within the same application, each built around a different way of working.
+
+### Creative Studio
+
+*A space for ideas to take shape.*
+
+- [ ] Creative workspace foundation
+- [ ] Reference collections
+- [ ] Image and asset previews
+- [ ] Color palettes
+- [ ] SVG tools
+- [ ] Creative resource organization
+- [ ] Export workflows
+
+### Productivity
+
+*A calmer way to organize your work.*
+
+- [ ] Productivity workspace foundation
+- [ ] Tasks and planning
+- [ ] Notes
+- [ ] Calendar
+- [ ] Document organization
+- [ ] Personal workflows
+
+### Rigel Vault
+
+*A personal space for what matters to you.*
+
+- [ ] Personal workspace foundation
+- [ ] Local file organization
+- [ ] Collections
+- [ ] Metadata and previews
+- [ ] Local search
+- [ ] Archives
+- [ ] Backup and recovery tools
+
+The exact capabilities of these workspaces will evolve as I begin developing them.
+
+I don't want every environment to become a variation of Developer Studio. Each should have its own purpose and experience.
+
+---
+
+## Chapter V — Public Preview & Distribution
+
+**Status: Planned**
+
+Before making Rigel Space publicly available, I want to make sure the application is ready to be used outside my own development environment.
+
+### Release Preparation
+
+- [ ] Review application architecture
+- [ ] Security hardening
+- [ ] Permission and access review
+- [ ] Data integrity testing
+- [ ] Dependency review
+- [ ] Performance testing
+- [ ] Windows compatibility testing
+- [ ] Application stability testing
+- [ ] Accessibility improvements
+
+### Distribution
+
+- [ ] Windows installer
+- [ ] Application versioning
+- [ ] Update infrastructure
+- [ ] Public documentation
+- [ ] Getting started guide
+- [ ] Bug reporting process
+- [ ] Official project website
+- [ ] First public preview
+
+The scope of the first public preview is not finalized yet. Some workspaces or tools may remain under development when it becomes available.
+
+There is currently no public application download.
+
+---
+
+## Chapter VI — Long-term Evolution
+
+**Status: Future**
+
+There are several ideas I'd like to explore once the application has a solid foundation and real-world usage.
+
+### Rigel Core
+
+Continued development of shared architecture, platform services, and communication between workspaces.
+
+### Rigel Flow
+
+Local automation and configurable workflows, with explicit user control over permissions and actions.
+
+### Workspace Integration
+
+A more connected experience where different environments can share useful resources without compromising privacy or independence.
+
+### Personalization
+
+More control over layouts, appearance, tools, and individual working environments.
+
+### Platform Evolution
+
+Exploring additional platforms, capabilities, and professional tools as the project matures.
+
+These are long-term directions rather than confirmed features.
+
+---
+
+## Principles I'm Building Around
+
+- **Work First** — The workspace should serve the work, not get in its way.
+- **Local-first** — Keep data and processing local wherever possible.
+- **Security** — Treat permissions, privacy, and data integrity seriously.
+- **Modularity** — Give every component a clear purpose.
+- **Performance** — Avoid unnecessary complexity and resource consumption.
+- **Craftsmanship** — Care about both how things work and how they feel.
+
+I want Rigel Space to grow into something coherent, useful, and distinctive rather than simply become a collection of features.
+
+---
+
+## Following the Progress
+
+I'll continue updating this roadmap as development moves forward.
+
+Completed milestones, technical decisions, experiments, and major changes will be documented in the [Development Journey](JOURNEY.md).
+
+For an introduction to the project and its current capabilities, see the [main README](../README.md).
+
+---
+
+<div align="center">
+
+### R I G E L
+
+*Your Space. Your Possibilities.*
+
+One step at a time.
+
+An independent project by **[Stozeks](https://github.com/Stozeks)**
+
+© 2026 Rigel Space. All rights reserved.
+
+</div>
