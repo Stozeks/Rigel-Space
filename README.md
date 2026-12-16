@@ -19,7 +19,7 @@
 
 ## About Rigel Space
 
-Rigel Space is a personal software project I started in October 2026.
+Rigel Space is an independent software project I started in early October 2026.
 
 The idea is to build a desktop application that brings different tools, projects, files, and workflows together without forcing everything into the same interface.
 
