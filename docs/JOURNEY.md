@@ -401,33 +401,61 @@ There is still a lot of work ahead, including further stability and security tes
 
 # Chapter II — Functional Expansion
 
-`Upcoming`
+`December 2026 · In progress`
 
 *Beyond the interface.*
 
-With the initial architectural and visual foundation established, I want to shift my attention toward functionality.
+## 12 — Understanding Projects
 
-The next major direction is **Project Intelligence**.
+*December 17–19, 2026*
 
-Instead of simply displaying files and directories, I want Developer Studio to understand more about the projects opened inside it.
+I introduced Project Intelligence to help Developer Studio understand the structure of an opened project, recognize technologies, inspect dependencies, and present meaningful project information.
 
-The initial direction includes:
+The analysis runs locally, within the authorized workspace, without executing project scripts or relying on external AI services.
 
-- Local project indexing
-- Programming language detection
-- Technology recognition
-- Framework detection
-- Project structure analysis
-- Dependency information
-- Project insights
+---
 
-I want these capabilities to work locally, without requiring external AI services or sending project contents to remote servers.
+## 13 — Search Beyond the File Tree
 
-This should provide a foundation for future search, navigation, Git integration, and other developer tools.
+*December 19–21, 2026*
 
-The exact implementation will evolve as I experiment and test different approaches.
+I expanded project navigation with Quick Open, workspace content search, and Intelligence Search.
 
-More about this chapter will be added as development progresses.
+These tools make it possible to explore files, locate text, and navigate project knowledge from within Developer Studio.
+
+---
+
+## 14 — Evolving the Astral Experience
+
+*December 21, 2026*
+
+I revisited the visual experience of Rigel Home and introduced Astral Genesis, interactive workspace portals, Living Cosmos, and Astral Passage transitions.
+
+My goal was to make the application feel more cohesive and expressive while preserving the focused nature of its professional workspaces.
+
+---
+
+## 15 — Introducing the Rigel Command Center
+
+*December 23, 2026*
+
+I introduced an adaptive Command Center that brings workspace actions and project knowledge together in a single keyboard-driven interface.
+
+I also expanded the editor experience with pinned tabs, tab reordering, navigation history, recent files, interactive breadcrumbs, and improved Project Explorer controls.
+
+---
+
+## 16 — Returning to Secure File Operations
+
+*December 23, 2026*
+
+I returned to one of the most technically challenging parts of Rigel Space: persistent file saving.
+
+After reviewing the architectural and security requirements, I established the foundations for workspace-scoped write authorization and document revision tracking.
+
+The saving mechanism itself remains disabled while I continue developing and validating the Secure Save Engine.
+
+At the latest recorded validation checkpoints, 84 frontend unit tests and 112 Rust library tests passed. Further native application testing and security hardening are still required.
 
 ---
 
@@ -442,7 +470,11 @@ More about this chapter will be added as development progresses.
 | December 2026 | Dedicated workspace architecture |
 | December 2026 | Astral Minimalism and Rigel Home |
 | December 16, 2026 | Visual Foundation milestone |
-| Upcoming | Project Intelligence and Functional Expansion |
+| December 17–19, 2026 | Project Intelligence |
+| December 19–21, 2026 | Search and navigation |
+| December 21, 2026 | Astral Home evolution |
+| December 23, 2026 | Rigel Command Center and advanced editor foundation |
+| December 23, 2026 | Secure Save Engine authorization and revision foundation |
 
 ---
 
