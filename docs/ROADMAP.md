@@ -7,7 +7,7 @@
 
 *From an idea to a complete desktop experience.*
 
-`Active Development` · `Last updated: December 2026`
+`Active Development` · `Last updated: December 27, 2026`
 
 [Overview](../README.md) · [Development Journey](JOURNEY.md)
 
@@ -32,7 +32,7 @@ I'd rather build things properly than commit to artificial deadlines.
 | Chapter | Direction | Status |
 | :--- | :--- | :--- |
 | I | Foundation & Identity | Completed |
-| II | Functional Expansion | Up Next |
+| II | Functional Expansion | In progress |
 | III | Professional Tooling | Planned |
 | IV | Workspace Expansion | Planned |
 | V | Public Preview & Distribution | Planned |
@@ -104,61 +104,74 @@ There are still improvements to make, but I can now focus more on what the appli
 
 ## Chapter II — Functional Expansion
 
-**Status: Up Next**
+**Status: In progress**
 
-My next focus is making Developer Studio more useful by introducing tools that help users understand, navigate, and work with their projects.
+My focus is making Developer Studio more useful by introducing tools that help users understand, navigate, and work with their projects.
 
 ### Project Intelligence
 
-- [ ] Local project indexing
-- [ ] Programming language detection
-- [ ] Technology and framework detection
-- [ ] Project structure analysis
-- [ ] Project metadata
-- [ ] Dependency overview
-- [ ] Project insights
-- [ ] Project overview interface
+- [x] Local, workspace-scoped project analysis
+- [x] Programming language detection
+- [x] Technology and framework detection
+- [x] Project structure analysis
+- [x] Project metadata
+- [x] Dependency overview
+- [x] Project knowledge and insights
+- [x] Project overview interface
 
-I want Rigel Space to understand more about an opened project instead of simply displaying its files.
-
-Project Intelligence is intended to become a foundation for other developer tools as the application grows.
+Project Intelligence works locally and uses bounded, read-only analysis. Its results describe static project evidence, not verified runtime behavior.
 
 ### Search & Navigation
 
-- [ ] Project-wide file search
-- [ ] Content search
-- [ ] Quick file navigation
-- [ ] Search filters
-- [ ] Search result previews
+- [x] Project-wide file search
+- [x] Content search
+- [x] Quick file navigation
+- [x] Search filters
+- [x] Search result previews
+- [x] Intelligence Search
 
-### Command Palette
+### Rigel Command Center
 
-- [ ] Central command interface
-- [ ] Quick access to workspace actions
-- [ ] Keyboard-driven navigation
-- [ ] Extensible command registry
+- [x] Central command interface
+- [x] Quick access to workspace actions
+- [x] Keyboard-driven navigation
+- [x] Extensible command registry
+- [x] Context-aware recommendations and recent commands
+- [x] Integrated project knowledge search
 
-### Workspace Experience
+### Advanced Editor & Workspace Experience
 
+- [x] Pinned and reorderable editor tabs
+- [x] Editor navigation history
+- [x] Recent files and interactive breadcrumbs
+- [x] Project Explorer refresh, active-file reveal, and filtering
 - [ ] Recent projects
 - [ ] Workspace preferences
-- [ ] Improved session management
 - [ ] Editor customization
 - [ ] Configurable keyboard shortcuts
 
+### Astral Home Evolution
+
+- [x] Astral Genesis
+- [x] Interactive workspace portals
+- [x] Living Cosmos
+- [x] Astral Passage transitions
+
 ### Secure File Operations
 
-- [ ] Persistent file saving
-- [ ] External modification detection
-- [ ] File conflict handling
+- [x] Secure Save Engine architecture
+- [x] Workspace-scoped write authorization foundation
+- [x] Document revision foundation
+- [x] File management contracts and preliminary validation
+- [ ] Secure Save Core
+- [ ] Editor integration and persistent file saving
+- [ ] External modification detection and conflict handling
 - [ ] File and directory creation
 - [ ] Rename and move operations
 - [ ] Safe deletion workflows
 - [ ] Data integrity and recovery mechanisms
 
-Some internal groundwork for file writing already exists, but persistent saving remains disabled.
-
-I've deferred its integration until the remaining security and data integrity concerns are properly addressed.
+I'm currently working toward the Secure Save Core. Persistent saving and filesystem mutations remain disabled. The file management contracts are groundwork, not executable file operations.
 
 ---
 
