@@ -35,7 +35,7 @@ Rigel Space is also a long-term project through which I want to explore software
 
 Here's a first look at what I've been working on.
 
-These screenshots are taken from the current internal development build. Both the interface and functionality will continue to evolve as I introduce new tools and refine the experience.
+These screenshots are taken from the December 16 internal development build. Both the interface and functionality will continue to evolve as I introduce new tools and refine the experience.
 
 ### Rigel Home
 
@@ -148,6 +148,14 @@ The goal is to create a comfortable development environment with useful project 
 - Rigel Design System
 - Animated workspace launcher
 - Smooth workspace transitions
+- Local Project Intelligence and project overview
+- Technology, framework, and dependency recognition
+- Quick Open, workspace content search, and Intelligence Search
+- Adaptive Rigel Command Center
+- Pinned and reorderable editor tabs
+- Editor navigation history, recent files, and interactive breadcrumbs
+- Improved Project Explorer controls
+- Astral Genesis, Living Cosmos, interactive workspace portals, and Astral Passage
 
 The application is already running as an internal desktop prototype.
 
@@ -155,16 +163,13 @@ For now, files can be opened and edited in memory. Saving changes to disk is not
 
 ### What I Want to Build Next
 
-- Project Intelligence
-- Project indexing
-- Technology and framework detection
-- File and content search
-- Command Palette
-- Git integration
+- Secure Save Engine
+- Secure file management
 - Integrated terminal
-- Secure file operations
+- Git integration
 - Workspace customization
-- Performance improvements
+- Code and symbol intelligence
+- Performance and stability improvements
 
 The order may change as development progresses.
 
@@ -253,13 +258,15 @@ Windows is currently my primary development platform.
 
 ## Current Progress
 
-**December 2026 — Visual Foundation Complete**
+**December 2026 — Functional Expansion**
 
-Rigel Space has come a long way from its initial concept.
+Following the completion of the visual foundation, I shifted my attention toward making Developer Studio a more capable development environment.
 
-The core architecture, workspace launcher, Developer Studio foundation, visual identity, and design system are now implemented.
+The latest development milestones introduce local Project Intelligence, project-wide search, an adaptive Rigel Command Center, improved editor navigation, and a new generation of the Astral Home experience.
 
-I'm currently moving from building the visual foundation toward developing the actual tools and capabilities of the application.
+I'm now developing the Secure Save Engine, with particular attention to filesystem authorization, document integrity, and reliable file operations.
+
+Rigel Space remains an internal desktop prototype. Persistent file saving is not yet enabled, and there is no public application download.
 
 | Milestone | Status |
 | :--- | :--- |
@@ -274,18 +281,21 @@ I'm currently moving from building the visual foundation toward developing the a
 | Astral Visual Identity | Implemented |
 | Rigel Design System | Implemented |
 | Professional Workspace Experience | Implemented |
-| Project Intelligence | Next |
-| Search & Navigation | Planned |
-| Command Palette | Planned |
-| Git Integration | Planned |
+| Project Intelligence | Implemented |
+| Search & Navigation | Implemented |
+| Rigel Command Center | Implemented |
+| Advanced Editor Foundation | Implemented |
+| Secure Save Engine | In progress |
+| File Management | Foundation only |
 | Terminal Engine | Planned |
-| Secure File Operations | Deferred |
+| Git Integration | Planned |
 | Settings & Personalization | Planned |
 | Performance & Stability | Planned |
 | Creative Studio | Planned |
 | Productivity | Planned |
 | Rigel Vault | Planned |
-| First Public Preview | Planned |
+| Internal Alpha | Planned |
+| Public Alpha | Planned |
 
 There is still a lot of work ahead, but the project is beginning to take shape.
 
