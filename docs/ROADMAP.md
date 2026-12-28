@@ -7,7 +7,7 @@
 
 *From an idea to a complete desktop experience.*
 
-`Active Development` · `Last updated: December 27, 2026`
+`Active Development` · `Last updated: December 28, 2026`
 
 [Overview](../README.md) · [Development Journey](JOURNEY.md)
 
@@ -163,15 +163,18 @@ Project Intelligence works locally and uses bounded, read-only analysis. Its res
 - [x] Workspace-scoped write authorization foundation
 - [x] Document revision foundation
 - [x] File management contracts and preliminary validation
-- [ ] Secure Save Core
-- [ ] Editor integration and persistent file saving
-- [ ] External modification detection and conflict handling
-- [ ] File and directory creation
-- [ ] Rename and move operations
-- [ ] Safe deletion workflows
-- [ ] Data integrity and recovery mechanisms
+- [x] Initial Secure Save Core and native Ctrl+S workflow (Stage 13.3c)
+- [x] Editor integration, Save All and per-document outcomes (Stage 13.4)
+- [x] External modification detection and conflict handling for saves
+- [x] Save / Don't Save / Cancel for unsaved tabs
+- [x] Native file and directory creation (Stage 13.5)
+- [ ] Secure rename and move operations (Stage 13.6 — in progress)
+- [ ] Rigel Action Dialog and expanded file context menu (in progress)
+- [ ] Recoverable deletion and quarantine
+- [ ] Recovery Center (Stage 13.7)
+- [ ] Broader format compatibility, data integrity and recovery validation
 
-I'm currently working toward the Secure Save Core. Persistent saving and filesystem mutations remain disabled. The file management contracts are groundwork, not executable file operations.
+I have verified saving and creation on disk in the internal Windows development build. Saving remains debug-only, non-atomic and subject to text-format restrictions; creation is limited to local NTFS. The regular-file rename backend is under development; document lifecycle integration and native UI acceptance are still pending. Move and recoverable deletion are not yet implemented.
 
 ---
 

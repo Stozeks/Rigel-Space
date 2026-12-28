@@ -236,7 +236,7 @@ However, several important concerns remained unresolved.
 
 Instead of introducing a partially reliable saving mechanism, I decided to defer its integration and continue developing other parts of the application.
 
-For now, Developer Studio supports in-memory editing, while persistent file saving remains unavailable.
+At that point, Developer Studio supported in-memory editing while persistent file saving remained unavailable. I returned to the problem later in December.
 
 I'll return to this part of the project when I can give it the attention and testing it requires.
 
@@ -453,9 +453,53 @@ I returned to one of the most technically challenging parts of Rigel Space: pers
 
 After reviewing the architectural and security requirements, I established the foundations for workspace-scoped write authorization and document revision tracking.
 
-The saving mechanism itself remains disabled while I continue developing and validating the Secure Save Engine.
+At that checkpoint, I kept the saving mechanism disabled while developing and validating the Secure Save Engine.
 
 At the latest recorded validation checkpoints, 84 frontend unit tests and 112 Rust library tests passed. Further native application testing and security hardening are still required.
+
+---
+
+## 17 — The First Native Save
+
+*December 26, 2026*
+
+I finally verified the first working native save workflow in Developer Studio (Stage 13.3c). Ctrl+S writes the edited document to disk after explicit native confirmation. I checked the actual file outside Rigel, repeated the save, and verified that declining authorization leaves the file unchanged and the unsaved edits available.
+
+This is why I postponed saving earlier: I wanted the write path to be a controlled part of the application rather than a shortcut around its security architecture.
+
+---
+
+## 18 — Advanced Save Workflow
+
+*December 28, 2026 · Stage 13.4*
+
+I extended the save engine to support multiple open documents. Save All requests confirmation for the selected batch and reports the result for each file. A conflict in one document does not prevent other eligible documents from being saved. I also integrated Save and Save All into Command Center and added Save / Don't Save / Cancel when closing an unsaved tab.
+
+During native testing I corrected a mismatch between the backend response and the interface, then verified successful writes, denied operations and external-change conflict handling on disposable files. Files with additional data streams are rejected rather than silently losing metadata.
+
+The initial workflow is working in the internal Windows debug build. Save-format restrictions remain, writes are not atomic, and broader release validation is still ahead.
+
+---
+
+## 19 — Creating Real Project Files
+
+*December 28, 2026 · Stage 13.5*
+
+I implemented file and directory creation from Project Explorer and Command Center, with native confirmation, non-overwriting creation, automatic tree refresh and opening of newly created files.
+
+I tested creating a TypeScript file, writing code into it, saving and reading it back from disk, creating a nested directory and file, rejecting duplicates and reserved names, and cancelling a creation request. All eight manual scenarios behaved as expected in the test workspace.
+
+The internal creation workflow currently targets Windows debug builds on local NTFS.
+
+---
+
+## 20 — Expanding Project File Management
+
+*December 28, 2026 · Stage 13.6 · In progress*
+
+I started building a reusable movable Rigel Action Dialog and the native backend for non-overwriting regular-file rename within the same directory. The rename backend has passed targeted automated tests, but I have not exposed it in the editor yet. Its integration depends on coordinating the lifecycle of open documents with file operations.
+
+I intend to expand the context menu, support moving files and directories, and implement recoverable deletion with a dedicated Recovery Center. These are upcoming capabilities, not completed features.
 
 ---
 
@@ -475,6 +519,10 @@ At the latest recorded validation checkpoints, 84 frontend unit tests and 112 Ru
 | December 21, 2026 | Astral Home evolution |
 | December 23, 2026 | Rigel Command Center and advanced editor foundation |
 | December 23, 2026 | Secure Save Engine authorization and revision foundation |
+| December 26, 2026 | First native save — verified on disk |
+| December 28, 2026 | Save All and advanced save workflow |
+| December 28, 2026 | Native file and folder creation |
+| December 28, 2026 | Secure file management and Action Dialog (in progress) |
 
 ---
 

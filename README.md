@@ -156,15 +156,18 @@ The goal is to create a comfortable development environment with useful project 
 - Editor navigation history, recent files, and interactive breadcrumbs
 - Improved Project Explorer controls
 - Astral Genesis, Living Cosmos, interactive workspace portals, and Astral Passage
+- Persistent file saving with native confirmation and external-change conflict detection
+- Save All with per-document results and protection for unsaved changes
+- Native file and folder creation from Project Explorer and Command Center
 
 The application is already running as an internal desktop prototype.
 
-For now, files can be opened and edited in memory. Saving changes to disk is not yet available.
+In the internal Windows development build, I can now open, edit, create and save real files within an authorized local project. I have manually verified the complete create–edit–save workflow on disk. These write operations remain limited to the supported debug environment; they are not public release features.
 
 ### What I Want to Build Next
 
-- Secure Save Engine
-- Secure file management
+- Secure rename, move and recoverable deletion
+- Recovery Center and further save-format compatibility
 - Integrated terminal
 - Git integration
 - Workspace customization
@@ -264,9 +267,13 @@ Following the completion of the visual foundation, I shifted my attention toward
 
 The latest development milestones introduce local Project Intelligence, project-wide search, an adaptive Rigel Command Center, improved editor navigation, and a new generation of the Astral Home experience.
 
-I'm now developing the Secure Save Engine, with particular attention to filesystem authorization, document integrity, and reliable file operations.
+**December 28, 2026 — Native file operations milestone.**
 
-Rigel Space remains an internal desktop prototype. Persistent file saving is not yet enabled, and there is no public application download.
+I have completed the initial Secure Save Engine workflow and native file and folder creation. Ctrl+S writes to disk; Save All uses one native confirmation and reports individual document outcomes. I also tested authorization denial, external modification conflicts, and Save / Don't Save / Cancel when closing unsaved tabs.
+
+The next stage is secure file management. A reusable movable Action Dialog and the backend for same-directory regular-file rename are under development; rename is not yet exposed in the editor. Move, recoverable deletion and the Recovery Center remain unfinished.
+
+Rigel Space remains an internal Windows desktop prototype. The current write workflow is debug-only, supports a limited set of text formats and line endings, and does not provide atomic writes. File creation is restricted to local NTFS. There is no public application download.
 
 | Milestone | Status |
 | :--- | :--- |
@@ -285,8 +292,10 @@ Rigel Space remains an internal desktop prototype. Persistent file saving is not
 | Search & Navigation | Implemented |
 | Rigel Command Center | Implemented |
 | Advanced Editor Foundation | Implemented |
-| Secure Save Engine | In progress |
-| File Management | Foundation only |
+| Secure Save Engine (initial workflow) | Implemented · native workflow tested |
+| File & folder creation | Implemented · native workflow tested |
+| Secure rename, move & delete | In progress |
+| Recovery Center | Planned |
 | Terminal Engine | Planned |
 | Git Integration | Planned |
 | Settings & Personalization | Planned |
@@ -307,6 +316,7 @@ I'm using this repository to document the development of Rigel Space, share prog
 
 - [Development Journey](docs/JOURNEY.md)
 - [Public Roadmap](docs/ROADMAP.md)
+- [Project website](https://vision.rigelspace.app)
 
 The application source code is currently maintained in a separate private development repository.
 
